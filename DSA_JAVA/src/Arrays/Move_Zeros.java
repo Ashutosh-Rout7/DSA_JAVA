@@ -2,7 +2,6 @@ package Arrays;
 
 public class Move_Zeros {
     public static void main(String[] args) {
-        
         //use worst case-O(n*n)
         int arr[]={0,0,3,0,5,6,0,7,2,0};
         int n=arr.length;
@@ -20,6 +19,5 @@ public class Move_Zeros {
        for(int result:arr){
            System.out.print(result+" ");
        }
-        
     }
 }
